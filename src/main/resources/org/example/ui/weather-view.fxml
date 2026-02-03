@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      alignment="CENTER"
+      styleClass="container"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.ui.WeatherController">
+
+    <TextField fx:id="cityField"
+               promptText="Enter city name"/>
+
+    <Button fx:id="fetchButton"
+            text="Get Weather"
+            onAction="#onFetchWeather"/>
+
+
+    <Label fx:id="resultLabel"
+           text="Weather info will appear here"/>
+
+</VBox>
+
